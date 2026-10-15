@@ -1,20 +1,26 @@
-# Durusoju Sharanya — Premium Developer Portfolio
+# Durusoju Sharanya — Developer Portfolio
 
-A fully handcrafted, framework-free personal portfolio built with pure HTML5, CSS3, and Vanilla JavaScript — no React, no Tailwind, no build step.
+<p align="center">
+  <img src="assets/images/profile.jpg" alt="Durusoju Sharanya" width="160" height="160" style="border-radius: 50%; box-shadow: 0 4px 20px rgba(99, 102, 241, 0.4);" />
+</p>
+
+<p align="center">
+  <strong>B.Tech 3rd-Year · Artificial Intelligence &amp; Machine Learning</strong><br />
+  Guru Nanak University (UIEMT), Hyderabad, Telangana
+</p>
+
+<p align="center">
+  <a href="https://durusojusharanya-ux.github.io/portfolio/"><img src="https://img.shields.io/badge/Live_Portfolio-6366f1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Portfolio" /></a>
+  <a href="https://github.com/durusojusharanya-ux"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://in.linkedin.com/in/durusoju-sharanya-827880354"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:durusojusharanya@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 ---
 
-## ✨ Design Concept
+## ✨ Overview
 
-A **dark-first** premium aesthetic inspired by high-end digital product studios:
-
-- Near-black / charcoal background with deep navy surfaces
-- Indigo–Violet–Cyan accent system via CSS custom properties
-- Glassmorphism navigation with backdrop blur
-- Bento-grid layout for About and Education sections
-- Animated gradient orb hero visual (pure CSS, no canvas)
-- Scroll-reveal animations with IntersectionObserver
-- Equally polished light theme with a single toggle
+A handcrafted, framework-free personal portfolio built with pure HTML5, CSS3, and Vanilla JavaScript — zero dependencies, zero build tools. Designed with dark-first aesthetics, electric-blue/violet glassmorphism, responsive bento grids, and interactive developer tooling.
 
 ---
 
@@ -97,16 +103,16 @@ python -m http.server 8000
 ### Sections
 | Section | Highlights |
 |---------|------------|
-| **Hero** | Cinematic typography, watermark, telemetry HUD tags, typewriter, entrance animations, social links |
-| **Terminal** | "DEVELOPER TERMINAL." — Interactive shell with real commands (`help`, `about`, `skills`, `projects`, `contact`, `clear`) |
-| **About** | "BUILDING AT THE INTERSECTION OF CODE, CREATIVITY & AI" + bento info cards |
-| **Skills** | "MY TOOLKIT." — 6 categorised domains (Programming, Web, App, Tools, CS, Design) |
-| **Projects** | "SELECTED WORK." — Real application screenshots, 5 category filters, 3D pointer tilt, live search, detail modal |
+| **Hero** | Cinematic typography, watermark, profile portrait with orbital apparatus, typewriter, entrance animations, social links |
+| **Terminal** | "DEVELOPER TERMINAL" — Interactive shell with real commands (`help`, `about`, `skills`, `projects`, `contact`, `clear`) |
+| **About** | "Building at the Intersection of Code, Creativity & AI" + bento info cards |
+| **Skills** | "MY TOOLKIT" — 6 categorised domains (Programming, Web, App, Tools, CS, Design) |
+| **Projects** | "SELECTED WORK" — Real application screenshots, 5 category filters, 3D pointer tilt, live search, detail modal |
 | **Education** | Academic Journey timeline (Guru Nanak University B.Tech AIML ongoing SGPA 8.00, Class XII 94.3%, Class X 92%) |
 | **Achievements** | NASA Space Apps Challenge 2026 Top 10 Finalist with official certificate preview, PDF download, and S.H.I.E.L.D. repository link |
 | **Certifications** | Generative AI MasterMind (Outskill) & NASA 3-Day AI Workshop with image previews, PDF viewers, and download buttons |
-| **Contact** | "LET'S CONNECT." — Email copy with toast feedback, LinkedIn, GitHub |
-| **Footer** | Monogram brand, 9-link navigation, copyright, framework-free attribution |
+| **Contact** | "LET'S CONNECT" — Email copy with toast feedback, LinkedIn, GitHub |
+| **Footer** | Monogram brand, 8-section navigation bar, minimalist layout |
 
 ### Interactive Superpowers
 - **Interactive Developer Terminal**: Fully functional client-side interactive shell supporting real commands (`help`, `about`, `skills`, `projects`, `contact`, `clear`), command history (`↑` and `↓`), and quick suggestion buttons.
