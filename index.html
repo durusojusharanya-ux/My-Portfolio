@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Durusoju Sharanya — AI &amp; ML undergraduate at Guru Nanak University, aspiring full-stack and app developer. Explore projects, skills, and achievements." />
+  <meta name="keywords" content="Durusoju Sharanya, AI ML portfolio, full-stack developer, Flutter, React, Hyderabad, Telangana" />
+  <meta name="author" content="Durusoju Sharanya" />
+  <meta name="theme-color" content="#030712" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#faf9f7" media="(prefers-color-scheme: light)" />
+
+  <!-- Open Graph -->
+  <meta property="og:title"       content="Durusoju Sharanya — Developer Portfolio" />
+  <meta property="og:description" content="AI &amp; ML Undergraduate | Aspiring Full-Stack &amp; App Developer — Hyderabad, Telangana" />
+  <meta property="og:type"        content="website" />
+  <meta property="og:url"         content="https://durusojusharanya-ux.github.io/portfolio/" />
+
+  <title>Durusoju Sharanya — Portfolio</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <!-- Fonts via Google -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Skip to content -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Reading progress bar -->
+  <div class="progress-bar" id="progress-bar" aria-hidden="true"></div>
+
+  <!-- Mobile overlay -->
+  <div id="mobile-overlay" class="mobile-overlay" aria-hidden="true"></div>
+
+  <!-- ════════════════════════════════════════
+       HEADER
+  ════════════════════════════════════════ -->
+  <header class="site-header" id="site-header" role="banner">
+    <div class="container header-inner">
+
+      <!-- Logo -->
+      <a href="#hero" class="logo" aria-label="Durusoju Sharanya — home">
+        <div class="logo-mark" aria-hidden="true">DS</div>
+        <div class="logo-text">
+          Durusoju Sharanya
+          <span class="logo-sub">AI &amp; ML · Developer</span>
+        </div>
+      </a>
+
+      <!-- Primary Nav -->
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+        <ul class="nav-list" role="list">
+          <li><a href="#about"          class="nav-link" data-section="about"          aria-current="false">About</a></li>
+          <li><a href="#terminal"       class="nav-link" data-section="terminal"       aria-current="false">Terminal</a></li>
+          <li><a href="#skills"         class="nav-link" data-section="skills"         aria-current="false">Skills</a></li>
+          <li><a href="#projects"       class="nav-link" data-section="projects"       aria-current="false">Projects</a></li>
+          <li><a href="#education"      class="nav-link" data-section="education"      aria-current="false">Education</a></li>
+          <li><a href="#achievements"   class="nav-link" data-section="achievements"   aria-current="false">Achievements</a></li>
+          <li><a href="#certifications" class="nav-link" data-section="certifications" aria-current="false">Certifications</a></li>
+          <li><a href="#contact"        class="nav-link" data-section="contact"        aria-current="false">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Controls -->
+      <div class="header-controls">
+        <!-- Command palette button -->
+        <button id="command-palette-btn" class="palette-trigger-btn" type="button"
+                aria-label="Open command palette (Ctrl+K or Cmd+K)" title="Command Palette (Ctrl+K)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="15" height="15" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="4"/>
+            <path d="m9 9 3 3-3 3"/>
+            <line x1="13" y1="15" x2="16" y2="15"/>
+          </svg>
+          <span class="cmd-shortcut" aria-hidden="true">⌘K</span>
+        </button>
+
+        <button id="theme-toggle" class="theme-btn" type="button" aria-label="Switch to light theme" title="Toggle theme">
+          <!-- moon icon (shown in dark mode) -->
+          <svg id="icon-moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+               width="17" height="17" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <!-- sun icon (shown in light mode) -->
+          <svg id="icon-sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+               width="17" height="17" aria-hidden="true" style="display:none">
+            <circle cx="12" cy="12" r="5"/>
+            <line x1="12" y1="1"  x2="12" y2="3"/>  <line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1" y1="12" x2="3"  y2="12"/> <line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+        </button>
+
+        <!-- Hamburger -->
+        <button id="mobile-menu-btn" class="mobile-menu-btn" type="button"
+                aria-expanded="false" aria-controls="primary-nav"
+                aria-label="Open navigation menu">
+          <span class="ham-bar" aria-hidden="true"></span>
+          <span class="ham-bar" aria-hidden="true"></span>
+          <span class="ham-bar" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ════════════════════════════════════════
+       MAIN
+  ════════════════════════════════════════ -->
+  <main id="main">
+
+    <!-- ────────────────────────────────────
+         HERO
+    ──────────────────────────────────── -->
+    <section id="hero" class="hero" aria-label="Introduction">
+
+      <!-- Background decoration -->
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-watermark">SHARANYA</div>
+        <div class="hero-grid-bg"></div>
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+        <div class="orb orb-4"></div>
+      </div>
+
+      <div class="container hero-inner">
+
+        <!-- Content -->
+        <div class="hero-content">
+
+          <span class="hero-eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            AI &amp; ML UNDERGRADUATE
+          </span>
+
+          <h1 class="hero-name">
+            DURUSOJU<br />
+            <span class="gradient-text">SHARANYA</span>
+          </h1>
+
+          <h2 class="hero-headline-main">
+            B.Tech 3rd-Year Student in Artificial Intelligence &amp; Machine Learning
+          </h2>
+
+          <p class="hero-headline-sub">
+            Aspiring Full-Stack &amp; App Developer &nbsp;·&nbsp;
+            <span class="typewriter-wrap" aria-live="polite"><span id="typewriter">AI &amp; Machine Learning</span><span class="typewriter-cursor" aria-hidden="true"></span></span>
+          </p>
+
+          <p class="hero-intro">
+            I'm a B.Tech third-year student specializing in Artificial Intelligence and Machine Learning, passionate about building modern web applications, exploring AI-driven solutions, and creating intuitive digital experiences. I enjoy turning ideas into practical projects while continuously improving my development and design skills.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary" id="hero-cta-projects">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/>
+                <rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/>
+              </svg>
+              Explore My Projects
+            </a>
+            <a href="#contact" class="btn btn-ghost" id="hero-cta-contact">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                <polyline points="22,6 12,13 2,6"/>
+              </svg>
+              Let's Connect
+            </a>
+          </div>
+
+          <div class="hero-socials">
+            <a href="https://github.com/durusojusharanya-ux" class="social-btn" id="hero-github"
+               target="_blank" rel="noopener noreferrer"
+               aria-label="GitHub — durusojusharanya-ux (opens in new tab)">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.17c-3.34.73-4.04-1.6-4.04-1.6-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.21.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.3 3.5.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4 11.5 11.5 0 0 1 3 .4c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12 24 5.37 18.63 0 12 0z"/>
+              </svg>
+              GitHub
+            </a>
+            <a href="https://in.linkedin.com/in/durusoju-sharanya-827880354" class="social-btn" id="hero-linkedin"
+               target="_blank" rel="noopener noreferrer"
+               aria-label="LinkedIn profile (opens in new tab)">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zm1.78 13.02H3.56V9h3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.46C23.21 24 24 23.23 24 22.28V1.72C24 .77 23.21 0 22.23 0z"/>
+              </svg>
+              LinkedIn
+            </a>
+            <!-- Resume button — shown only when PDF exists (controlled by JS) -->
+            <a href="assets/resume/Sharanya-Resume.pdf" class="social-btn" id="hero-resume"
+               download aria-label="Download Resume PDF" style="display:none">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              Resume
+            </a>
+          </div>
+        </div>
+
+        <!-- Profile Photo & Futuristic Visual Apparatus -->
+        <div class="hero-visual" aria-label="Durusoju Sharanya profile photo">
+          <div class="avatar-glow" aria-hidden="true"></div>
+          <div class="avatar-outer-ring" aria-hidden="true">
+            <div class="orbit-dot-wrap">
+              <div class="orbit-dot"></div>
+            </div>
+          </div>
+          <div class="avatar-conic-ring" aria-hidden="true"></div>
+          <div class="avatar-inner">
+            <img src="assets/images/profile.jpg" alt="Durusoju Sharanya — AI &amp; ML Undergraduate" class="avatar-photo" />
+          </div>
+          <span class="avatar-badge">AI &amp; ML · 3rd Year</span>
+          <!-- floating tech elements -->
+          <div class="float-orb fo-1" aria-hidden="true"></div>
+          <div class="float-orb fo-2" aria-hidden="true"></div>
+          <div class="float-orb fo-3" aria-hidden="true"></div>
+        </div>
+
+      </div>
+
+      <!-- Scroll cue -->
+      <div class="scroll-cue" aria-hidden="true">
+        <span>Scroll</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <polyline points="6 9 12 15 18 9"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ────────────────────────────────────
+         INTERACTIVE DEVELOPER TERMINAL
+    ──────────────────────────────────── -->
+    <section id="terminal" class="section section-terminal" aria-labelledby="terminal-heading">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-label">Interactive Console</span>
+          <h2 class="section-title" id="terminal-heading">DEVELOPER TERMINAL</h2>
+          <p class="section-desc">
+            Query my background, skills, and projects directly via this simulated interactive shell.
+          </p>
+        </div>
+
+        <div class="terminal-container reveal" role="region" aria-label="Interactive Developer Terminal">
+          <!-- Window Header Bar -->
+          <div class="terminal-bar">
+            <div class="terminal-dots" aria-hidden="true">
+              <span class="t-dot t-dot-red"></span>
+              <span class="t-dot t-dot-yellow"></span>
+              <span class="t-dot t-dot-green"></span>
+            </div>
+            <div class="terminal-title">sharanya@portfolio-os: ~ (zsh)</div>
+            <div class="terminal-status" aria-hidden="true">
+              <span class="status-pulse-dot"></span> LIVE
+            </div>
+          </div>
+
+          <!-- Quick Suggestion Buttons -->
+          <div class="terminal-quick-cmds" role="group" aria-label="Quick command shortcuts">
+            <span class="quick-label">Try:</span>
+            <button type="button" class="term-quick-btn" data-cmd="help">help</button>
+            <button type="button" class="term-quick-btn" data-cmd="about">about</button>
+            <button type="button" class="term-quick-btn" data-cmd="skills">skills</button>
+            <button type="button" class="term-quick-btn" data-cmd="projects">projects</button>
+            <button type="button" class="term-quick-btn" data-cmd="contact">contact</button>
+            <button type="button" class="term-quick-btn" data-cmd="clear">clear</button>
+          </div>
+
+          <!-- Terminal Output Screen -->
+          <div class="terminal-body" id="terminal-body" tabindex="0" aria-live="polite">
+            <div class="term-line welcome-line">
+              <span class="term-accent">Welcome to Durusoju Sharanya's Developer Terminal v2.6.0 [Interactive Shell]</span>
+            </div>
+            <div class="term-line help-hint">
+              Type <span class="term-highlight">'help'</span> to inspect available commands, or click any shortcut above.
+            </div>
+          </div>
+
+          <!-- Terminal Input Row -->
+          <form class="terminal-input-row" id="terminal-form" autocomplete="off">
+            <label for="terminal-input" class="term-prompt">
+              <span class="prompt-user">sharanya</span><span class="prompt-sep">@</span><span class="prompt-host">dev-env</span><span class="prompt-sym">:~$</span>
+            </label>
+            <input type="text" id="terminal-input" class="terminal-input" 
+                   placeholder="type a command (e.g. 'help', 'skills', 'projects')..."
+                   aria-label="Terminal command input" spellcheck="false" autocorrect="off" autocapitalize="off" />
+            <button type="submit" class="terminal-submit-btn" aria-label="Execute command">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6"/>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ────────────────────────────────────
+         ABOUT
+    ──────────────────────────────────── -->
+    <section id="about" class="section" aria-labelledby="about-heading">
+      <div class="container">
+
+        <div class="section-header reveal">
+          <span class="section-label">About Me</span>
+          <h2 class="section-title" id="about-heading">Building at the Intersection of Code, Creativity &amp; AI</h2>
+        </div>
+
+        <div class="about-grid">
+          <!-- Main bio card -->
+          <div class="about-card reveal">
+            <p class="about-lead">
+              Hi — I'm Durusoju Sharanya, a B.Tech third-year student in Artificial Intelligence and Machine Learning from Hyderabad, building thoughtful digital experiences across web, mobile, and intelligent systems.
+            </p>
+            <p class="about-body">
+              My engineering focus centers on bridging intelligent computational models with clean, intuitive software interfaces. I actively develop full-stack web applications, craft mobile experiences using Flutter, and apply Design Thinking principles to solve genuine, practical problems.
+            </p>
+            <p class="about-body">
+              I thrive in collaborative team environments and high-intensity hackathons — including NASA Space Apps Challenge 2026, where our team prototype reached the Top 10 Pre-Qualification Finalist stage. Dedicated to continuous learning, I am constantly exploring advancements in AI, modern web architectures, and mobile ecosystems.
+            </p>
+
+            <div class="about-interests">
+              <div class="interest-item"><span class="interest-icon">🤖</span> Artificial Intelligence &amp; Machine Learning</div>
+              <div class="interest-item"><span class="interest-icon">🌐</span> Full-Stack Web Development</div>
+              <div class="interest-item"><span class="interest-icon">📱</span> Mobile Application Development (Flutter)</div>
+              <div class="interest-item"><span class="interest-icon">🎨</span> UI/UX Design &amp; Design Thinking</div>
+              <div class="interest-item"><span class="interest-icon">⚡</span> Practical Technology Projects</div>
+              <div class="interest-item"><span class="interest-icon">🤝</span> Team Collaboration &amp; Continuous Learning</div>
+            </div>
+          </div>
+
+          <!-- Bento side cards -->
+          <div class="about-bento">
+
+            <div class="bento-card reveal reveal-delay-1">
+              <div class="bento-icon">🎓</div>
+              <div class="bento-title">Current Year</div>
+              <div class="bento-value"><span class="bento-accent">3rd</span> Year</div>
+              <div class="bento-sub">B.Tech AI &amp; ML · 2024–2028</div>
+            </div>
+
+            <div class="bento-card reveal reveal-delay-2">
+              <div class="bento-icon">📍</div>
+              <div class="bento-title">Location</div>
+              <div class="bento-value" style="font-size:1.15rem">Hyderabad</div>
+              <div class="bento-sub">Telangana, India</div>
+            </div>
+
+            <div class="bento-card reveal reveal-delay-3">
+              <div class="bento-icon">✨</div>
+              <div class="bento-title">Currently Exploring</div>
+              <div class="bento-tags">
+                <span class="bento-tag">LLMs</span>
+                <span class="bento-tag">RAG</span>
+                <span class="bento-tag">Flutter</span>
+                <span class="bento-tag">Full-Stack</span>
+              </div>
+            </div>
+
+            <div class="bento-card reveal reveal-delay-4">
+              <div class="bento-icon">🚀</div>
+              <div class="bento-title">Achievement</div>
+              <div class="bento-value" style="font-size:1rem;line-height:1.4">NASA Space Apps 2026</div>
+              <div class="bento-sub">Top 10 Pre-Qualifier · Finalist</div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ────────────────────────────────────
+         SKILLS
+    ──────────────────────────────────── -->
+    <section id="skills" class="section" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Skills</span>
+          <h2 class="section-title" id="skills-heading">MY TOOLKIT</h2>
+          <p class="section-desc">
+            A curated technical toolkit across modern software engineering, mobile development,
+            machine learning, and product design.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+
+          <div class="skill-card reveal">
+            <div class="skill-card-header">
+              <div class="skill-card-icon">💻</div>
+              <h3 class="skill-card-title">Programming</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">Java</span>
+              <span class="skill-tag">C</span>
+              <span class="skill-tag">JavaScript</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal reveal-delay-1">
+            <div class="skill-card-header">
+              <div class="skill-card-icon">🌐</div>
+              <h3 class="skill-card-title">Web Development</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">HTML</span>
+              <span class="skill-tag">CSS</span>
+              <span class="skill-tag">React.js</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal reveal-delay-2">
+            <div class="skill-card-header">
+              <div class="skill-card-icon">📱</div>
+              <h3 class="skill-card-title">App Development</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Flutter</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal reveal-delay-3">
+            <div class="skill-card-header">
+              <div class="skill-card-icon">🛠️</div>
+              <h3 class="skill-card-title">Tools &amp; Technologies</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">VS Code</span>
+              <span class="skill-tag">Cursor</span>
+              <span class="skill-tag">Firebase</span>
+              <span class="skill-tag">Antigravity</span>
+              <span class="skill-tag">Git</span>
+              <span class="skill-tag">GitHub</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal reveal-delay-1">
+            <div class="skill-card-header">
+              <div class="skill-card-icon">🧠</div>
+              <h3 class="skill-card-title">Computer Science</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Data Structures and Algorithms</span>
+              <span class="skill-tag">Operating Systems</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal reveal-delay-2">
+            <div class="skill-card-header">
+              <div class="skill-card-icon">🎨</div>
+              <h3 class="skill-card-title">Design &amp; Productivity</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">UI/UX Design</span>
+              <span class="skill-tag">Design Thinking</span>
+              <span class="skill-tag">Canva</span>
+              <span class="skill-tag">MS Word</span>
+              <span class="skill-tag">MS Excel</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ────────────────────────────────────
+         PROJECTS
+    ──────────────────────────────────── -->
+    <section id="projects" class="section" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Projects</span>
+          <h2 class="section-title" id="projects-heading">SELECTED WORK</h2>
+          <p class="section-desc">
+            Projects, experiments, and ideas explored through technology.
+          </p>
+        </div>
+
+        <!-- Controls -->
+        <div class="projects-controls">
+          <div class="filter-tabs" role="group" aria-label="Filter projects by category">
+            <button class="filter-btn active" data-filter="all"       type="button">All Projects</button>
+            <button class="filter-btn"        data-filter="web"       type="button">Web Development</button>
+            <button class="filter-btn"        data-filter="ai"        type="button">AI / ML</button>
+            <button class="filter-btn"        data-filter="app"       type="button">App Development</button>
+            <button class="filter-btn"        data-filter="hackathon" type="button">Hackathons</button>
+          </div>
+
+          <div class="search-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+            <input type="search" class="project-search" id="project-search"
+                   placeholder="Search projects…" aria-label="Search projects" />
+          </div>
+        </div>
+
+        <!-- Grid (cards injected by JS) -->
+        <div class="projects-grid" id="projects-grid" aria-live="polite" aria-label="Projects">
+        </div>
+
+        <!-- Empty state -->
+        <div class="no-projects" id="no-projects" role="status" aria-live="polite">
+          <div class="no-projects-icon" aria-hidden="true">🔍</div>
+          <h3>No projects found</h3>
+          <p>Try a different filter or search term.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ────────────────────────────────────
+         EDUCATION
+    ──────────────────────────────────── -->
+    <section id="education" class="section" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Education</span>
+          <h2 class="section-title" id="education-heading">Academic Journey</h2>
+        </div>
+
+        <div class="timeline" role="list" aria-label="Education timeline">
+
+          <!-- B.Tech -->
+          <div class="timeline-item reveal" role="listitem">
+            <div class="timeline-marker" aria-hidden="true">
+              <div class="timeline-dot"></div>
+            </div>
+            <article class="edu-card" aria-label="B.Tech Artificial Intelligence and Machine Learning">
+              <div class="edu-card-top">
+                <div>
+                  <div class="edu-meta-row">
+                    <span class="edu-badge edu-badge-current">Current · 3rd Year</span>
+                    <span class="edu-period">2024 — 2028</span>
+                  </div>
+                </div>
+                <div class="edu-score-wrap" aria-label="SGPA 8.00">
+                  <div class="edu-score-label">SGPA</div>
+                  <div class="edu-score-value">8.00</div>
+                </div>
+              </div>
+              <h3 class="edu-degree">B.Tech — Artificial Intelligence &amp; Machine Learning</h3>
+              <p class="edu-institution">Guru Nanak University, Hyderabad, Telangana</p>
+              <p class="edu-desc">
+                Core coursework: Machine Learning, Deep Learning, NLP, Data Structures &amp; Algorithms,
+                Operating Systems, DBMS, Python, Web Technologies, and Software Engineering.
+                Actively participating in hackathons, technical clubs, and collaborative team projects.
+              </p>
+            </article>
+          </div>
+
+          <!-- Class XII -->
+          <div class="timeline-item reveal reveal-delay-1" role="listitem">
+            <div class="timeline-marker" aria-hidden="true">
+              <div class="timeline-dot"></div>
+            </div>
+            <article class="edu-card" aria-label="Class XII — Sri Chaitanya JR Kalasala">
+              <div class="edu-card-top">
+                <div>
+                  <div class="edu-meta-row">
+                    <span class="edu-badge">Completed</span>
+                    <span class="edu-period">2022 — 2024</span>
+                  </div>
+                </div>
+                <div class="edu-score-wrap" aria-label="94.3 percent">
+                  <div class="edu-score-label">Score</div>
+                  <div class="edu-score-value">94.3%</div>
+                </div>
+              </div>
+              <h3 class="edu-degree">Intermediate — MPC (Maths, Physics, Chemistry)</h3>
+              <p class="edu-institution">Sri Chaitanya JR Kalasala, Peerzadiguda, Rangareddy, Telangana</p>
+              <p class="edu-desc">
+                Achieved 94.3% aggregate, building a strong analytical and quantitative foundation that
+                underpins current engineering studies.
+              </p>
+            </article>
+          </div>
+
+          <!-- Class X -->
+          <div class="timeline-item reveal reveal-delay-2" role="listitem">
+            <div class="timeline-marker" aria-hidden="true">
+              <div class="timeline-dot"></div>
+            </div>
+            <article class="edu-card" aria-label="Class X — New Vision High School">
+              <div class="edu-card-top">
+                <div>
+                  <div class="edu-meta-row">
+                    <span class="edu-badge">Completed</span>
+                    <span class="edu-period">2021 — 2022</span>
+                  </div>
+                </div>
+                <div class="edu-score-wrap" aria-label="92 percent">
+                  <div class="edu-score-label">Score</div>
+                  <div class="edu-score-value">92%</div>
+                </div>
+              </div>
+              <h3 class="edu-degree">SSC — Secondary School Certificate (Class X)</h3>
+              <p class="edu-institution">New Vision High School, Mahabubabad, Telangana</p>
+              <p class="edu-desc">
+                Secured 92% with distinction, consistently among top performers throughout secondary school.
+              </p>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ────────────────────────────────────
+         ACHIEVEMENTS
+    ──────────────────────────────────── -->
+    <section id="achievements" class="section" aria-labelledby="achievements-heading">
+      <div class="container">
+
+        <div class="section-header reveal">
+          <span class="section-label">Achievements</span>
+          <h2 class="section-title" id="achievements-heading">Milestones &amp; Honors</h2>
+        </div>
+
+        <!-- Achievement cards -->
+        <div class="achieve-grid">
+          <article class="achieve-card reveal" aria-label="NASA International Space Apps Challenge 2026 Top 10 Pre-Qualifier">
+            <div class="achieve-preview-wrap">
+              <img src="assets/certificates/previews/nasa-space-apps-top-10-finalist.jpg"
+                   alt="NASA Space Apps Challenge 2026 Top 10 Team Selection Certificate"
+                   class="achieve-preview-img"
+                   loading="lazy" />
+              <span class="cert-preview-badge">Verified Certificate</span>
+            </div>
+            <div class="achieve-card-content">
+              <div class="achieve-badge-row">
+                <span class="achieve-badge">Top 10 Finalist</span>
+                <span class="achieve-org">Pre-Qualification Round · UIEMT, Guru Nanak University</span>
+              </div>
+              <h3 class="achieve-title">NASA International Space Apps Challenge 2026</h3>
+              <p class="achieve-desc">
+                Our team's project <strong>S.H.I.E.L.D.</strong> (Space Hazard Identification and Environmental Logistics
+                Device) was selected as a <strong>Top 10 Pre-Qualifier</strong> at the NASA Space Apps
+                Challenge 2026 — a global hackathon with thousands of participating teams worldwide.
+                Organised by Space Apps India and SUMVN at Guru Nanak University (UIEMT), Hyderabad.
+              </p>
+              <p class="achieve-date">April 10–11, 2026 · Global Hackathon Pre-Qualification</p>
+              <div class="achieve-actions">
+                <a href="assets/certificates/achievements/nasa-space-apps-top-10-finalist.pdf"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="cert-btn cert-btn-primary"
+                   aria-label="View NASA Space Apps Top 10 Certificate PDF (opens in new tab)">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" width="15" height="15"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                  View Certificate
+                </a>
+                <a href="assets/certificates/achievements/nasa-space-apps-top-10-finalist.pdf"
+                   download="NASA-Space-Apps-2026-Top-10-Finalist-Sharanya.pdf"
+                   class="cert-btn cert-btn-ghost"
+                   aria-label="Download NASA Space Apps Top 10 Certificate PDF">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" width="15" height="15"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                  Download PDF
+                </a>
+                <a href="https://github.com/durusojusharanya-ux/S.H.I.E.L.D"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="cert-btn cert-btn-ghost"
+                   aria-label="View S.H.I.E.L.D. project repository on GitHub (opens in new tab)">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" width="15" height="15"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.17c-3.34.73-4.04-1.6-4.04-1.6-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.21.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.3 3.5.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4 11.5 11.5 0 0 1 3 .4c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12 24 5.37 18.63 0 12 0z"/></svg>
+                  S.H.I.E.L.D. Repo
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ────────────────────────────────────
+         CERTIFICATIONS & WORKSHOPS
+    ──────────────────────────────────── -->
+    <section id="certifications" class="section" aria-labelledby="certifications-heading">
+      <div class="container">
+
+        <div class="section-header reveal">
+          <span class="section-label">Certifications &amp; Workshops</span>
+          <h2 class="section-title" id="certifications-heading">Credentials &amp; Learning</h2>
+        </div>
+
+        <div class="cert-grid">
+
+          <!-- Generative AI Mastermind -->
+          <article class="cert-card reveal" aria-label="Generative AI MasterMind Certification">
+            <div class="cert-preview-wrap">
+              <img src="assets/certificates/previews/generative-ai-mastermind.jpg"
+                   alt="Generative AI MasterMind Certificate issued by Outskill"
+                   class="cert-preview-img"
+                   loading="lazy" />
+              <span class="cert-preview-badge">Verified Credential</span>
+            </div>
+            <div class="cert-card-content">
+              <div class="cert-type">Certification · Outskill</div>
+              <h3 class="cert-title">Generative AI MasterMind</h3>
+              <p class="cert-issuer">Issued to Durusoju Sharanya by Vaibhav Sisinty, Founder of Outskill</p>
+              <p class="cert-date">2025 · Credential ID Verified</p>
+              <div class="cert-card-actions">
+                <a href="assets/certificates/certifications/generative-ai-mastermind.pdf"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="cert-btn cert-btn-primary"
+                   aria-label="View Generative AI Mastermind Certificate PDF (opens in new tab)">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" width="14" height="14"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                  View Certificate
+                </a>
+                <a href="assets/certificates/certifications/generative-ai-mastermind.pdf"
+                   download="Generative-AI-Mastermind-Sharanya.pdf"
+                   class="cert-btn cert-btn-ghost"
+                   aria-label="Download Generative AI Mastermind Certificate PDF">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" width="14" height="14"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                  Download
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- NASA 3-Day AI Workshop -->
+          <article class="cert-card reveal reveal-delay-1" aria-label="NASA 3-Day AI Workshop Certificate">
+            <div class="cert-preview-wrap">
+              <img src="assets/certificates/previews/nasa-space-apps-ai-workshop.jpg"
+                   alt="NASA 3-Day AI Workshop Participation Certificate"
+                   class="cert-preview-img"
+                   loading="lazy" />
+              <span class="cert-preview-badge">Verified Workshop</span>
+            </div>
+            <div class="cert-card-content">
+              <div class="cert-type">Workshop Certificate · NASA Space Apps India</div>
+              <h3 class="cert-title">NASA 3-Day AI Workshop</h3>
+              <p class="cert-issuer">Organised by Space Apps India &amp; SUMVN at Guru Nanak University (UIEMT)</p>
+              <p class="cert-date">April 06–08, 2026 · Microsoft &amp; RICH Partnered</p>
+              <div class="cert-card-actions">
+                <a href="assets/certificates/workshops/nasa-space-apps-ai-workshop.pdf"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="cert-btn cert-btn-primary"
+                   aria-label="View NASA 3-Day AI Workshop Certificate PDF (opens in new tab)">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" width="14" height="14"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                  View Certificate
+                </a>
+                <a href="assets/certificates/workshops/nasa-space-apps-ai-workshop.pdf"
+                   download="NASA-Space-Apps-AI-Workshop-Sharanya.pdf"
+                   class="cert-btn cert-btn-ghost"
+                   aria-label="Download NASA 3-Day AI Workshop Certificate PDF">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" width="14" height="14"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                  Download
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Repository link for all certificates -->
+        <div class="cert-repo-banner reveal">
+          <a href="https://github.com/durusojusharanya-ux/Certificates"
+             target="_blank"
+             rel="noopener noreferrer"
+             class="cert-repo-link"
+             aria-label="Explore all verified certificates on GitHub (opens in new tab)">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" width="18" height="18"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.17c-3.34.73-4.04-1.6-4.04-1.6-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.21.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.3 3.5.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4 11.5 11.5 0 0 1 3 .4c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12 24 5.37 18.63 0 12 0z"/></svg>
+            Explore All Official Certificates on GitHub Repository →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ────────────────────────────────────
+         CONTACT
+    ──────────────────────────────────── -->
+    <section id="contact" class="section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-label">Contact</span>
+          <h2 class="section-title" id="contact-heading">LET'S CONNECT</h2>
+          <p class="contact-intro">
+            Open to internships, collaborative projects, and meaningful technical conversations.
+            Drop me a line through any channel below — I typically respond within 24 hours.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+
+          <!-- Copy email -->
+          <button class="contact-card copy-email-card reveal" id="copy-email-btn"
+                  type="button" aria-label="Copy email address durusojusharanya@gmail.com">
+            <div class="contact-card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+              </svg>
+            </div>
+            <div class="contact-card-body">
+              <div class="contact-card-label">Email</div>
+              <div class="contact-card-value" id="email-value">durusojusharanya@gmail.com</div>
+            </div>
+            <span class="copy-action-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="13" height="13"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Click to copy
+            </span>
+          </button>
+
+          <!-- LinkedIn -->
+          <a href="https://in.linkedin.com/in/durusoju-sharanya-827880354"
+             class="contact-card reveal reveal-delay-1"
+             id="contact-linkedin"
+             target="_blank" rel="noopener noreferrer"
+             aria-label="LinkedIn profile (opens in new tab)">
+            <div class="contact-card-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zm1.78 13.02H3.56V9h3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.46C23.21 24 24 23.23 24 22.28V1.72C24 .77 23.21 0 22.23 0z"/>
+              </svg>
+            </div>
+            <div class="contact-card-body">
+              <div class="contact-card-label">LinkedIn</div>
+              <div class="contact-card-value">durusoju-sharanya</div>
+            </div>
+          </a>
+
+          <!-- GitHub -->
+          <a href="https://github.com/durusojusharanya-ux"
+             class="contact-card reveal reveal-delay-2"
+             id="contact-github"
+             target="_blank" rel="noopener noreferrer"
+             aria-label="GitHub profile (opens in new tab)">
+            <div class="contact-card-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.17c-3.34.73-4.04-1.6-4.04-1.6-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.21.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.3 3.5.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4 11.5 11.5 0 0 1 3 .4c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12 24 5.37 18.63 0 12 0z"/>
+              </svg>
+            </div>
+            <div class="contact-card-body">
+              <div class="contact-card-label">GitHub</div>
+              <div class="contact-card-value">durusojusharanya-ux</div>
+            </div>
+          </a>
+
+        </div>
+
+        <p class="contact-note reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+            <circle cx="12" cy="10" r="3"/>
+          </svg>
+          Hyderabad, Telangana, India &nbsp;·&nbsp; Typically responds within 24 hours
+        </p>
+
+        <!-- Accessible live region for copy feedback -->
+        <div id="copy-live-region" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ════════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="logo-mark" aria-hidden="true">DS</div>
+          <div>
+            <div class="footer-name">Durusoju Sharanya</div>
+            <div class="footer-sub">AI &amp; ML · Full-Stack · App Dev</div>
+          </div>
+        </div>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="#about">About</a>
+          <a href="#terminal">Terminal</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#education">Education</a>
+          <a href="#achievements">Achievements</a>
+          <a href="#certifications">Certifications</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button id="scroll-top-btn" class="scroll-top-btn" type="button" aria-label="Scroll back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"/>
+    </svg>
+  </button>
+
+  <!-- Toast container -->
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- ════════════════════════════════════════
+       PROJECT MODAL
+  ════════════════════════════════════════ -->
+  <div id="project-modal" class="modal" role="dialog" aria-modal="true"
+       aria-labelledby="modal-title-text" aria-hidden="true">
+    <div class="modal-overlay" id="modal-overlay"></div>
+    <div class="modal-panel" id="modal-panel" tabindex="-1">
+      <button class="modal-close" id="modal-close" type="button" aria-label="Close project details">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+      <!-- Content injected by JS -->
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════
+       COMMAND PALETTE (Ctrl+K / Cmd+K)
+  ════════════════════════════════════════ -->
+  <div id="command-palette" class="palette-modal" role="dialog" aria-modal="true" aria-label="Command Palette" aria-hidden="true">
+    <div class="palette-overlay" id="palette-overlay"></div>
+    <div class="palette-panel" id="palette-panel" tabindex="-1">
+      <div class="palette-header">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18" class="palette-search-icon" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+        </svg>
+        <input type="text" id="palette-input" class="palette-input"
+               placeholder="Type a command or search (e.g. 'projects', 'theme', 'email')..."
+               aria-label="Search portfolio commands" autocomplete="off" spellcheck="false" />
+        <button type="button" class="palette-close-btn" id="palette-close-btn" aria-label="Close command palette">Esc</button>
+      </div>
+
+      <div class="palette-results" id="palette-results" role="listbox" aria-label="Commands">
+        <!-- Injected via JavaScript -->
+      </div>
+
+      <div class="palette-footer" aria-hidden="true">
+        <span class="p-hint"><kbd>↑</kbd><kbd>↓</kbd> Navigate</span>
+        <span class="p-hint"><kbd>↵</kbd> Select</span>
+        <span class="p-hint"><kbd>Esc</kbd> Close</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

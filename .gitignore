@@ -1,0 +1,6 @@
+# IDE & Temporary Files
+.specstory/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
