@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://durusojusharanya-ux.github.io/portfolio/"><img src="https://img.shields.io/badge/Live_Portfolio-6366f1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Portfolio" /></a>
+  <a href="https://durusojusharanya-ux.github.io/My-Portfolio/"><img src="https://img.shields.io/badge/Live_Portfolio-6366f1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Portfolio" /></a>
   <a href="https://github.com/durusojusharanya-ux"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://in.linkedin.com/in/durusoju-sharanya-827880354"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:durusojusharanya@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -161,12 +161,12 @@ python -m http.server 8000
    git init
    git add .
    git commit -m "Initial portfolio"
-   git remote add origin https://github.com/durusojusharanya-ux/portfolio.git
+   git remote add origin https://github.com/durusojusharanya-ux/My-Portfolio.git
    git push -u origin main
    ```
 3. In repository **Settings → Pages**, set Source to `main` branch, `/ (root)`
 4. Your site will be live at:
-   `https://durusojusharanya-ux.github.io/portfolio/`
+   `https://durusojusharanya-ux.github.io/My-Portfolio/`
 
 Add an optional `404.html` that redirects to `index.html` for single-page GitHub Pages compatibility.
 
