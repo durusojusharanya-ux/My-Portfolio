@@ -1628,6 +1628,9 @@ button { font-family: inherit; cursor: pointer; }
 .project-cover-shield {
   background: linear-gradient(135deg, #042f2e 0%, #0f4c54 45%, #0c4a6e 100%);
 }
+.project-cover-talentlens {
+  background: linear-gradient(135deg, #0b1329 0%, #0284c7 45%, #7c3aed 100%);
+}
 .project-cover-campus {
   background: linear-gradient(135deg, #1e1b4b 0%, #4c1d95 45%, #0e7490 100%);
 }

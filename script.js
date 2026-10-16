@@ -80,24 +80,24 @@ const PROJECTS = [
     note: 'S.H.I.E.L.D. is an active lunar command-centre hackathon prototype repository hosted at github.com/durusojusharanya-ux/S.H.I.E.L.D.',
   },
   {
-    id: 'campusconnect',
-    title: 'CampusConnect',
-    subtitle: 'Campus Engagement & Activity Discovery Hub',
-    categories: ['app'],
-    status: { label: 'In Development', cls: 'status-active' },
-    image: 'assets/project-images/campusconnect.png',
-    cover: 'campus',
-    coverEmoji: '🎓',
-    shortDesc: 'A mobile application concept designed to help university students discover campus events, workshops, technical hackathons, and student activities in one streamlined feed.',
-    overview: 'CampusConnect is a mobile application concept engineered to centralize university campus engagement. It addresses the common student problem of fragmented event notices across chat groups and physical noticeboards by offering a unified discovery portal for workshops, hackathons, seminars, and campus club activities.',
-    purpose:  'To bridge information gaps on campus and make event discovery, student networking, and peer collaboration frictionless through a modern mobile interface.',
-    solution: 'Designing and prototyping a cross-platform Flutter application with Firebase Authentication and Cloud Firestore for event listings, categorized bookmarks, and interactive registration reminders.',
-    myContrib:'Led conceptual product definition, created the UI/UX wireframes and user journey maps in Canva and Figma/Design Thinking workflows, and initiated the Flutter client prototype with modular component architecture.',
-    challenges:'Designing an intuitive filtering system for concurrent campus happenings without cognitive overload, and structuring scalable Firestore schemas for event participation tracking.',
-    technologies: ['Flutter', 'Dart', 'Firebase', 'UI/UX Design', 'Design Thinking'],
-    github: null, // In development — repository link will be updated upon initial public release
+    id: 'talentlens',
+    title: 'TalentLens AI',
+    subtitle: 'AI-Powered Resume Screening & Recruitment Intelligence Platform',
+    categories: ['ai', 'web'],
+    status: { label: 'Active', cls: 'status-active' },
+    image: 'assets/project-images/talentlens.png',
+    cover: 'talentlens',
+    coverEmoji: '🎯',
+    shortDesc: 'An explainable, privacy-first AI resume screening and recruitment intelligence SaaS platform built with FastAPI, scikit-learn TF-IDF, React 19, and TypeScript.',
+    overview: 'TalentLens AI is an end-to-end recruitment intelligence and candidate ranking platform engineered for hiring teams and engineering managers. It eliminates recruiter fatigue while solving cloud AI privacy risks by running an explainable mathematical matching engine (TF-IDF vector overlap + cosine similarity) with high-fidelity PDF extraction entirely locally with 100% data sovereignty.',
+    purpose:  'To provide defensible, ethical, and evidence-backed candidate screening that delivers instant clarity into skill matching while guaranteeing candidate PII privacy through zero cloud API dependencies.',
+    solution: 'Built a high-performance FastAPI backend with scikit-learn for TF-IDF n-gram vectorization and PyMuPDF for resume parsing, combined with a modern React 19 / TypeScript single-page application featuring side-by-side comparison for up to 4 candidates, a 6-stage recruitment funnel, interview workspace, and auditable markdown report generation.',
+    myContrib:'Architected the full-stack system and matching pipeline: implemented the mathematical TF-IDF scoring algorithm with boundary-safe skill extraction, developed FastAPI REST endpoints, and built the responsive colorful AI SaaS dashboard in React 19 with candidate comparison matrices and activity timelines.',
+    challenges:'Eliminating false-positive skill matches without relying on costly third-party cloud LLMs, parsing unstructured multi-page PDF resume layouts reliably, and engineering a transparent multi-candidate comparison matrix with granular evidence citations.',
+    technologies: ['FastAPI', 'Python', 'scikit-learn', 'TF-IDF', 'React 19', 'TypeScript', 'Vite', 'PyMuPDF'],
+    github: 'https://github.com/durusojusharanya-ux/TalentLens-Ai',
     demo: null,
-    note: 'CampusConnect is currently in active prototyping and development. Features, data schemas, and public repo links are subject to release schedule updates.',
+    note: 'TalentLens AI is an active public open-source project hosted at github.com/durusojusharanya-ux/TalentLens-Ai featuring 100% private local execution with zero cloud AI API fees.',
   },
 ];
 
@@ -660,6 +660,7 @@ document.addEventListener('DOMContentLoaded', () => {
 let previouslyFocused = null;
 
 function openModal(projectId) {
+  if (projectId === 'campusconnect') projectId = 'talentlens';
   const project = PROJECTS.find(p => p.id === projectId);
   if (!project) return;
 
@@ -807,7 +808,7 @@ document.addEventListener('DOMContentLoaded', () => {
 <div class="term-line">  <span class="term-highlight">help</span>       - Display this list of available shell commands</div>
 <div class="term-line">  <span class="term-highlight">about</span>      - View academic standing, specialization, and engineering focus</div>
 <div class="term-line">  <span class="term-highlight">skills</span>     - List verified technical tools, languages, and frameworks</div>
-<div class="term-line">  <span class="term-highlight">projects</span>   - Overview of active projects (Eventra, S.H.I.E.L.D., CampusConnect)</div>
+<div class="term-line">  <span class="term-highlight">projects</span>   - Overview of active projects (Eventra, S.H.I.E.L.D., TalentLens AI)</div>
 <div class="term-line">  <span class="term-highlight">contact</span>    - Display direct contact channels, GitHub, and LinkedIn</div>
 <div class="term-line">  <span class="term-highlight">clear</span>      - Clear the current terminal buffer</div>
 `,
@@ -844,10 +845,10 @@ document.addEventListener('DOMContentLoaded', () => {
 <div class="term-line">   - Lunar rover telemetry &amp; hazard simulation dashboard.</div>
 <div class="term-line">   - NASA Space Apps Challenge 2026 Top 10 Pre-Qualification Finalist.</div>
 <div class="term-line">   - Tech: React, Vite, Framer Motion, Recharts, Node.js, Express, MongoDB.</div>
-<div class="term-line">3. <span class="term-highlight">CAMPUSCONNECT</span> [App Development]</div>
-<div class="term-line">   - University event and hackathon discovery mobile app prototype.</div>
-<div class="term-line">   - Status: Active Prototype / In Development.</div>
-<div class="term-line">   - Tech: Flutter, Dart, Firebase, UI/UX Design.</div>
+<div class="term-line">3. <span class="term-highlight">TALENTLENS AI</span> [AI &amp; Machine Learning / Web Development]</div>
+<div class="term-line">   - Explainable AI resume screening &amp; recruitment intelligence SaaS platform.</div>
+<div class="term-line">   - Tech: FastAPI, Python, scikit-learn (TF-IDF), React 19, TypeScript, PyMuPDF.</div>
+<div class="term-line">   - Public Repo: https://github.com/durusojusharanya-ux/TalentLens-Ai</div>
 `,
 
     contact: () => `
@@ -1007,7 +1008,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // Projects
     { id: 'proj-eventra', group: 'Projects', icon: '📅', title: 'Eventra', desc: 'Event Management Platform (React, Node, Mongo)', action: () => openModal('eventra') },
     { id: 'proj-shield', group: 'Projects', icon: '🛡️', title: 'S.H.I.E.L.D.', desc: 'NASA Space Apps Top 10 Finalist Lunar Rover', action: () => openModal('shield') },
-    { id: 'proj-campus', group: 'Projects', icon: '📱', title: 'CampusConnect', desc: 'Campus Activity Discovery (Flutter, Firebase)', action: () => openModal('campusconnect') },
+    { id: 'proj-talentlens', group: 'Projects', icon: '🎯', title: 'TalentLens AI', desc: 'AI-Powered Resume Screening & Recruitment Intelligence (FastAPI, React 19)', action: () => openModal('talentlens') },
 
     // Quick Actions
     { id: 'act-email', group: 'Actions', icon: '📋', title: 'Copy Email Address', desc: 'durusojusharanya@gmail.com', action: () => { $('copy-email-btn')?.click(); } },

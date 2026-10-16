@@ -41,7 +41,7 @@ portfolio/
 │   ├── project-images/ # Genuine application interface screenshots
 │   │   ├── eventra.png # Eventra full-stack management platform screenshot
 │   │   ├── shield.png  # S.H.I.E.L.D. lunar command-centre interface screenshot
-│   │   └── campusconnect.png # CampusConnect mobile discovery hub screenshot
+│   │   └── talentlens.png # TalentLens AI resume screening SaaS platform screenshot
 │   └── certificates/   # Official credentials and high-res image previews
 │       ├── certifications/
 │       │   └── generative-ai-mastermind.pdf
@@ -117,7 +117,7 @@ python -m http.server 8000
 ### Interactive Superpowers
 - **Interactive Developer Terminal**: Fully functional client-side interactive shell supporting real commands (`help`, `about`, `skills`, `projects`, `contact`, `clear`), command history (`↑` and `↓`), and quick suggestion buttons.
 - **Keyboard Command Palette (`Ctrl+K` / `⌘K`)**: Instant search and navigation modal supporting keyboard traversal (`↑↓`, `Enter`, `Esc`), section jumping, project launches, theme toggling, and contact actions.
-- **Real Project Screenshots**: Genuine application interfaces for Eventra, S.H.I.E.L.D. lunar command centre, and CampusConnect with hover zoom, ambient blue/violet overlays, and status badges.
+- **Real Project Screenshots**: Genuine application interfaces for Eventra, S.H.I.E.L.D. lunar command centre, and TalentLens AI resume screening platform with hover zoom, ambient blue/violet overlays, and status badges.
 - **Verified Credentials Showcase**: In-line high-resolution certificate previews, "View Certificate" (opens PDF in tab), "Download PDF", and link to the central [Certificates GitHub Repository](https://github.com/durusojusharanya-ux/Certificates).
 - **3D Project Cards with Pointer Tilt**: Hardware-accelerated perspective tilt tracking cursor coordinates, animated glow rings, and responsive showcase.
 - **Project Category Filters**: Live switching across `All Projects`, `Web Development`, `AI / ML`, `App Development`, and `Hackathons`.
@@ -130,7 +130,7 @@ python -m http.server 8000
 ### Verified Projects & Repositories
 1. **Eventra** — Full-stack event management platform (`https://github.com/durusojusharanya-ux/Eventra`). Real application interface screenshot saved in `assets/project-images/eventra.png`.
 2. **S.H.I.E.L.D.** — Lunar rover command-centre and telemetry dashboard prototype; NASA Space Apps 2026 Top 10 Pre-Qualifier (`https://github.com/durusojusharanya-ux/S.H.I.E.L.D`). Real interface screenshot saved in `assets/project-images/shield.png`.
-3. **CampusConnect** — Mobile application concept & Flutter prototype for campus activity and hackathon discovery. Interface screenshot saved in `assets/project-images/campusconnect.png`.
+3. **TalentLens AI** — AI-powered resume screening & recruitment intelligence SaaS platform (`https://github.com/durusojusharanya-ux/TalentLens-Ai`). Built with FastAPI, scikit-learn TF-IDF, React 19, and TypeScript with 100% private local execution. Interface screenshot saved in `assets/project-images/talentlens.png`.
 
 ---
 
@@ -140,7 +140,7 @@ python -m http.server 8000
 |------|--------|-------|
 | Eventra Repo | ✅ Verified & Linked | `https://github.com/durusojusharanya-ux/Eventra` |
 | S.H.I.E.L.D. Repo | ✅ Verified & Linked | `https://github.com/durusojusharanya-ux/S.H.I.E.L.D` |
-| CampusConnect | 🛠️ In Development | Prototyping active; Flutter & Firebase architecture |
+| TalentLens AI Repo | ✅ Verified & Linked | `https://github.com/durusojusharanya-ux/TalentLens-Ai` (FastAPI, TF-IDF, React 19) |
 | Certificates Repo | ✅ Verified & Linked | `https://github.com/durusojusharanya-ux/Certificates` |
 | Institution | ✅ Verified | Guru Nanak University (UIEMT), Hyderabad, Telangana |
 | Academic Records | ✅ Verified | B.Tech AIML (2024–2028, ongoing, SGPA 8.00), Class XII (94.3%), Class X (92%) |
