@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="NoviTech Certificate of Completion — Full Stack Development">
+  <defs>
+    <linearGradient id="nt-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#eef2f6"/>
+    </linearGradient>
+    <linearGradient id="nt-wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f7b733"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="nt-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fcd34d"/>
+      <stop offset="50%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card Canvas -->
+  <rect width="800" height="450" fill="url(#nt-bg)"/>
+  <rect x="16" y="16" width="768" height="418" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Top Navy & Gold Header Wave -->
+  <path d="M0,0 L800,0 L800,82 Q580,104 380,62 Q180,22 0,58 Z" fill="#0f1b3d"/>
+  <path d="M0,48 Q160,115 360,55 Q200,86 0,88 Z" fill="url(#nt-wave)" opacity="0.92"/>
+
+  <!-- NoviTech Brand Top Right -->
+  <g transform="translate(615, 20)">
+    <rect x="0" y="6" width="22" height="22" rx="3" transform="rotate(45 11 17)" fill="#f59e0b"/>
+    <text x="11" y="21" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="800" fill="#0f1b3d" text-anchor="middle">NT</text>
+    <text x="32" y="19" font-family="Plus Jakarta Sans, Georgia, serif" font-size="17" font-weight="700" fill="#ffffff">NoviTech</text>
+    <text x="32" y="30" font-family="Inter, Arial, sans-serif" font-size="7.5" fill="#cbd5e1">the innovation partner</text>
+  </g>
+
+  <!-- ISO Seal Top Right -->
+  <g transform="translate(698, 102)">
+    <circle cx="0" cy="0" r="34" fill="url(#nt-gold)"/>
+    <circle cx="0" cy="0" r="28" fill="#1e3a8a" stroke="#ffffff" stroke-width="1.5"/>
+    <text x="0" y="-11" font-family="Inter, Arial, sans-serif" font-size="6.5" font-weight="700" fill="#fde68a" text-anchor="middle">CERTIFIED</text>
+    <text x="0" y="2" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="800" fill="#ffffff" text-anchor="middle">ISO</text>
+    <text x="0" y="12" font-family="Inter, Arial, sans-serif" font-size="6" font-weight="600" fill="#fde68a" text-anchor="middle">9001:2015</text>
+    <text x="0" y="22" font-family="Inter, Arial, sans-serif" font-size="6" font-weight="700" fill="#ffffff" text-anchor="middle">COMPANY</text>
+  </g>
+
+  <!-- Credential ID -->
+  <text x="48" y="124" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="#1e293b">NT_B30FSDEE30</text>
+
+  <!-- Title -->
+  <text x="400" y="138" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="29" font-weight="800" fill="#0f294a" text-anchor="middle" letter-spacing="0.5">Certificate of Completion</text>
+
+  <!-- Body Text -->
+  <text x="400" y="192" font-family="Georgia, serif" font-size="18" fill="#1e293b" text-anchor="middle">
+    This is to certify that <tspan font-weight="700" fill="#0f1b3d">DURUSOJU SHARANYA</tspan>
+  </text>
+  <text x="400" y="226" font-family="Georgia, serif" font-size="18" fill="#1e293b" text-anchor="middle">
+    has successfully completed the 30 Days MasterClass in
+  </text>
+  <text x="400" y="260" font-family="Georgia, serif" font-size="19" font-weight="700" fill="#0f294a" text-anchor="middle">
+    Full Stack Development
+  </text>
+  <text x="400" y="294" font-family="Georgia, serif" font-size="16" fill="#334155" text-anchor="middle">
+    From <tspan font-weight="700">18.09.2026 to 28.10.2026</tspan> · NoviTech R&amp;D Private Limited
+  </text>
+
+  <!-- Footer Seal & Signatories -->
+  <g transform="translate(400, 368)">
+    <circle cx="0" cy="0" r="28" fill="none" stroke="#1e3a8a" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="22" fill="none" stroke="#1e3a8a" stroke-width="0.8" stroke-dasharray="2,2"/>
+    <text x="0" y="-4" font-family="Inter, Arial, sans-serif" font-size="6.5" font-weight="700" fill="#1e3a8a" text-anchor="middle">NOVITECH R&amp;D</text>
+    <text x="0" y="6" font-family="Inter, Arial, sans-serif" font-size="6" fill="#1e3a8a" text-anchor="middle">Coimbatore</text>
+  </g>
+
+  <line x1="78" y1="362" x2="232" y2="362" stroke="#94a3b8" stroke-width="1"/>
+  <text x="155" y="380" font-family="Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f294a" text-anchor="middle">Mr. S. Bharani Chandar</text>
+  <text x="155" y="395" font-family="Inter, Arial, sans-serif" font-size="9.5" fill="#475569" text-anchor="middle">Software Developer, NoviTech R&amp;D</text>
+
+  <line x1="568" y1="362" x2="722" y2="362" stroke="#94a3b8" stroke-width="1"/>
+  <text x="645" y="380" font-family="Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f294a" text-anchor="middle">Mr. A. Vinothkumar</text>
+  <text x="645" y="395" font-family="Inter, Arial, sans-serif" font-size="9.5" fill="#475569" text-anchor="middle">Director, NoviTech R&amp;D Pvt. Ltd.</text>
+</svg>
+

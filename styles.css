@@ -2333,8 +2333,13 @@ button { font-family: inherit; cursor: pointer; }
 /* Certifications */
 .cert-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: var(--sp-6);
+}
+@media (max-width: 1024px) {
+  .cert-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
 .cert-card {
@@ -2483,6 +2488,19 @@ button { font-family: inherit; cursor: pointer; }
   color: var(--accent);
   border-color: var(--border-accent);
   transform: translateY(-1px);
+}
+.cert-id-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.45em 0.9em;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  line-height: 1.4;
 }
 .cert-repo-banner {
   margin-top: var(--space-7);
