@@ -109,7 +109,7 @@ python -m http.server 8000
 | **Skills** | "MY TOOLKIT" — 6 categorised domains (Programming, Web, App, Tools, CS, Design) |
 | **Projects** | "SELECTED WORK" — Real application screenshots, 5 category filters, 3D pointer tilt, live search, detail modal |
 | **Education** | Academic Journey timeline (Guru Nanak University B.Tech AIML ongoing SGPA 8.00, Class XII 94.3%, Class X 92%) |
-| **Achievements** | NASA Space Apps Challenge 2026 Top 10 Finalist with official certificate preview, PDF download, and S.H.I.E.L.D. repository link |
+| **Achievements** | NASA Space Apps Challenge 2026 Top 6 Finalist with official certificate preview, PDF download, and S.H.I.E.L.D. repository link |
 | **Certifications** | Generative AI MasterMind (Outskill) & NASA 3-Day AI Workshop with image previews, PDF viewers, and download buttons |
 | **Contact** | "LET'S CONNECT" — Email copy with toast feedback, LinkedIn, GitHub |
 | **Footer** | Monogram brand, 8-section navigation bar, minimalist layout |
@@ -129,7 +129,7 @@ python -m http.server 8000
 
 ### Verified Projects & Repositories
 1. **Eventra** — Full-stack event management platform (`https://github.com/durusojusharanya-ux/Eventra`). Real application interface screenshot saved in `assets/project-images/eventra.png`.
-2. **S.H.I.E.L.D.** — Lunar rover command-centre and telemetry dashboard prototype; NASA Space Apps 2026 Top 10 Pre-Qualifier (`https://github.com/durusojusharanya-ux/S.H.I.E.L.D`). Real interface screenshot saved in `assets/project-images/shield.png`.
+2. **S.H.I.E.L.D.** — Lunar rover command-centre and telemetry dashboard prototype; NASA Space Apps 2026 Top 6 Pre-Qualifier (`https://github.com/durusojusharanya-ux/S.H.I.E.L.D`). Real interface screenshot saved in `assets/project-images/shield.png`.
 3. **TalentLens AI** — AI-powered resume screening & recruitment intelligence SaaS platform (`https://github.com/durusojusharanya-ux/TalentLens-Ai`). Built with FastAPI, scikit-learn TF-IDF, React 19, and TypeScript with 100% private local execution. Interface screenshot saved in `assets/project-images/talentlens.png`.
 
 ---
@@ -148,7 +148,7 @@ python -m http.server 8000
 | Project Screenshots | ✅ Verified | 3 real screenshot assets in `assets/project-images/` |
 | Resume PDF | ⚠️ Action Required | Place `Sharanya-Resume.pdf` in `assets/` or `assets/resume/` to auto-activate download button |
 | Academic Records | ✅ Verified | B.Tech AIML (2024–2028, ongoing, SGPA 8.00), Class XII (94.3%), Class X (92%) |
-| Achievements & Certs | ✅ Verified | NASA Space Apps 2026 Top 10 Finalist, Outskill GenAI, NASA 3-Day Workshop |
+| Achievements & Certs | ✅ Verified | NASA Space Apps 2026 Top 6 Finalist, Outskill GenAI, NASA 3-Day Workshop |
 | Legacy Artifact Audit | ✅ Verified | Completely eliminated all unverified project references |
 
 ---

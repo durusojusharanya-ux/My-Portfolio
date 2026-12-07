@@ -14,7 +14,7 @@
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1 | **Generative AI MasterMind** | Certification | Outskill (Vaibhav Sisinty, Founder) | Outskill Online Cohort | Durusoju Sharanya | 2025 | [`assets/certificates/certifications/generative-ai-mastermind.pdf`](file:///assets/certificates/certifications/generative-ai-mastermind.pdf) | [`assets/certificates/previews/generative-ai-mastermind.jpg`](file:///assets/certificates/previews/generative-ai-mastermind.jpg) | [GitHub Certificates Repo](https://github.com/durusojusharanya-ux/Certificates/blob/main/generative-ai-mastermind.pdf) | ✅ Verified Authentic |
 | 2 | **NASA 3-Day AI Workshop** | Workshop Certificate | Space Apps India & SUMVN | Guru Nanak University (UIEMT), Hyderabad · Partners: RICH, Microsoft, Dhruva Space, Outshade, AIC-DSU | Durusoju Sharanya | April 06–08, 2026 | [`assets/certificates/workshops/nasa-space-apps-ai-workshop.pdf`](file:///assets/certificates/workshops/nasa-space-apps-ai-workshop.pdf) | [`assets/certificates/previews/nasa-space-apps-ai-workshop.jpg`](file:///assets/certificates/previews/nasa-space-apps-ai-workshop.jpg) | [GitHub Certificates Repo](https://github.com/durusojusharanya-ux/Certificates/blob/main/nasa-space-apps-ai-workshop.pdf) | ✅ Verified Authentic |
-| 3 | **NASA Space Apps Challenge 2026 — Top 10 Finalist** | Hackathon Achievement | Space Apps India & SUMVN (NASA Space Apps Challenge) | Guru Nanak University (UIEMT), Hyderabad · Pre-Qualification Round | Durusoju Sharanya & Team (Project: S.H.I.E.L.D.) | April 10–11, 2026 | [`assets/certificates/achievements/nasa-space-apps-top-10-finalist.pdf`](file:///assets/certificates/achievements/nasa-space-apps-top-10-finalist.pdf) | [`assets/certificates/previews/nasa-space-apps-top-10-finalist.jpg`](file:///assets/certificates/previews/nasa-space-apps-top-10-finalist.jpg) | [GitHub S.H.I.E.L.D. Repo](https://github.com/durusojusharanya-ux/S.H.I.E.L.D) & [Certificates Repo](https://github.com/durusojusharanya-ux/Certificates/blob/main/nasa-space-apps-top-10-finalist.pdf) | ✅ Verified Authentic |
+| 3 | **NASA Space Apps Challenge 2026 — Top 6 Finalist** | Hackathon Achievement | Space Apps India & SUMVN (NASA Space Apps Challenge) | Guru Nanak University (UIEMT), Hyderabad · Pre-Qualification Round | Durusoju Sharanya & Team (Project: S.H.I.E.L.D.) | April 10–11, 2026 | [`assets/certificates/achievements/nasa-space-apps-top-10-finalist.pdf`](file:///assets/certificates/achievements/nasa-space-apps-top-10-finalist.pdf) | [`assets/certificates/previews/nasa-space-apps-top-10-finalist.jpg`](file:///assets/certificates/previews/nasa-space-apps-top-10-finalist.jpg) | [GitHub S.H.I.E.L.D. Repo](https://github.com/durusojusharanya-ux/S.H.I.E.L.D) & [Certificates Repo](https://github.com/durusojusharanya-ux/Certificates/blob/main/nasa-space-apps-top-10-finalist.pdf) | ✅ Verified Authentic |
 
 ---
 
@@ -43,9 +43,9 @@
 - **Local Preview Asset:** `assets/certificates/previews/nasa-space-apps-ai-workshop.jpg`
 - **Portfolio Integration:** Displayed under **Certifications & Workshops** with verified workshop badge and action buttons.
 
-### 2.3 NASA Space Apps Challenge 2026 — Top 10 Pre-Qualifier Selection
+### 2.3 NASA Space Apps Challenge 2026 — Top 6 Pre-Qualifier Selection
 - **Type:** Hackathon Competitive Milestone
-- **Award:** Certificate of Participation & Top 10 Team Selection for Project **S.H.I.E.L.D.**
+- **Award:** Certificate of Participation & Top 6 Team Selection for Project **S.H.I.E.L.D.**
 - **Organizers:** Space Apps India & SUMVN
 - **Host Institution:** Guru Nanak University (UIEMT), Hyderabad, Telangana
 - **Dates:** April 10, 2026 – April 11, 2026

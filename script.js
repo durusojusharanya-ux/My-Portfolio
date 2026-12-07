@@ -68,7 +68,7 @@ const PROJECTS = [
     image: 'assets/project-images/shield.png',
     cover: 'shield',
     coverEmoji: '🛡️',
-    shortDesc: 'A lunar rover simulation and command-centre prototype built for NASA Space Apps Challenge 2026 — our team reached the Top 10 Pre-Qualifier stage.',
+    shortDesc: 'A lunar rover simulation and command-centre prototype built for NASA Space Apps Challenge 2026 — our team reached the Top 6 Pre-Qualifier stage.',
     overview: 'S.H.I.E.L.D. is a hackathon prototype exploring a lunar rover command-and-control dashboard. It visualizes telemetry data including rover system health, battery reserves, thermal sensor readings, and simulated environmental hazard alerts — coupled with a fallback-mode concept for handling communication signal disruption.',
     purpose:  'To prototype an accessible mission-control interface that demonstrates how ground operators might monitor and respond to lunar rover telemetry, hazard alerts, and emergency resilience scenarios.',
     solution: 'Built an interactive simulation dashboard featuring Recharts-powered telemetry graphs, animated status indicators using Framer Motion, and a fallback UI state for simulated signal loss. Backed by a Node.js/Express API serving simulated lunar sensor feeds.',
@@ -843,7 +843,7 @@ document.addEventListener('DOMContentLoaded', () => {
 <div class="term-line">2. <span class="term-highlight">S.H.I.E.L.D.</span> [AI / Hackathon]</div>
 <div class="term-line">   - Space Hazard Identification and Environmental Logistics Device.</div>
 <div class="term-line">   - Lunar rover telemetry &amp; hazard simulation dashboard.</div>
-<div class="term-line">   - NASA Space Apps Challenge 2026 Top 10 Pre-Qualification Finalist.</div>
+<div class="term-line">   - NASA Space Apps Challenge 2026 Top 6 Pre-Qualification Finalist.</div>
 <div class="term-line">   - Tech: React, Vite, Framer Motion, Recharts, Node.js, Express, MongoDB.</div>
 <div class="term-line">3. <span class="term-highlight">TALENTLENS AI</span> [AI &amp; Machine Learning / Web Development]</div>
 <div class="term-line">   - Explainable AI resume screening &amp; recruitment intelligence SaaS platform.</div>
@@ -1001,13 +1001,13 @@ document.addEventListener('DOMContentLoaded', () => {
     { id: 'nav-skills', group: 'Navigation', icon: '⚡', title: 'Skills Toolkit', desc: 'Languages, frameworks, tools', action: () => scrollToId('skills') },
     { id: 'nav-projects', group: 'Navigation', icon: '📂', title: 'Selected Projects', desc: 'Explore all project showcases', action: () => scrollToId('projects') },
     { id: 'nav-education', group: 'Navigation', icon: '🎓', title: 'Academic Journey', desc: 'B.Tech, Class XII, Class X', action: () => scrollToId('education') },
-    { id: 'nav-achievements', group: 'Navigation', icon: '🏆', title: 'Achievements', desc: 'NASA Space Apps Top 10 Finalist', action: () => scrollToId('achievements') },
+    { id: 'nav-achievements', group: 'Navigation', icon: '🏆', title: 'Achievements', desc: 'NASA Space Apps Top 6 Finalist', action: () => scrollToId('achievements') },
     { id: 'nav-certifications', group: 'Navigation', icon: '📜', title: 'Certifications', desc: 'GenAI & Space Apps workshops', action: () => scrollToId('certifications') },
     { id: 'nav-contact', group: 'Navigation', icon: '✉️', title: 'Contact', desc: 'Email, GitHub, LinkedIn', action: () => scrollToId('contact') },
 
     // Projects
     { id: 'proj-eventra', group: 'Projects', icon: '📅', title: 'Eventra', desc: 'Event Management Platform (React, Node, Mongo)', action: () => openModal('eventra') },
-    { id: 'proj-shield', group: 'Projects', icon: '🛡️', title: 'S.H.I.E.L.D.', desc: 'NASA Space Apps Top 10 Finalist Lunar Rover', action: () => openModal('shield') },
+    { id: 'proj-shield', group: 'Projects', icon: '🛡️', title: 'S.H.I.E.L.D.', desc: 'NASA Space Apps Top 6 Finalist Lunar Rover', action: () => openModal('shield') },
     { id: 'proj-talentlens', group: 'Projects', icon: '🎯', title: 'TalentLens AI', desc: 'AI-Powered Resume Screening & Recruitment Intelligence (FastAPI, React 19)', action: () => openModal('talentlens') },
 
     // Quick Actions
